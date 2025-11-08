@@ -1,0 +1,87 @@
+html {
+    background-color: gray;
+}
+
+h1.glow {
+  text-align: center;
+  color: #000000;
+  text-shadow: 0 0 10px rgb(119,240,127), 0 0 20px rgb(119,240,127), 0 0 30px rgb(119,240,127);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/*I was just testing text shadow here, even though the assignment did not call for it*/
+
+/*p.shadow {
+  font-size: 18px;
+  color: #000000;
+  text-shadow: 2px 2px 4px #aaa;
+}*/
+
+/*Another test with text shadow, again was just messing around with it*/
+
+a:hover {
+  color: rgb(0, 255, 17);
+  font-weight: bold;
+}
+
+@keyframes button {
+  0%   {background-color:rgb(58,47,107); left:0px; top:0px;}
+  10%  {background-color:rgb(54,102,156); left:100px; top:0px;}
+  20%  {background-color:rgb(65,160,174); left:100px; top:100px;}
+  30%  {background-color:rgb(62,201,149); left:0px; top:100px;}
+  40% {background-color:rgb(119,240,127); left:0px; top:0px;}
+}
+
+button.go-button {
+  width: 100px;
+  height: 100px;
+  position:relative;
+  background-color: rgb(150,240,127);
+  animation-name: button;
+  animation-duration: 3s;
+  border: black 5px solid;
+}
+
+.go-button:active {
+  transform: translateY(2px);
+  background-color: #1e6111;
+  box-shadow: 7px black;
+}
+
+/*I chose this style for the button, it took me a few minutes to understand how to tinker with the animation, but I like how it turned out.
+I tried not to make it too flashy, and also made it a gradient to make it more visually appealing. I added a button press effect as well
+to make it feel more interactive.*/
+
+div.image {
+  display: block;
+  width: 700px;
+  height: 700px;
+  overflow: hidden;
+  margin-left: 250px;
+  margin-top: 50px;
+  border: white 5px solid;
+}
+
+div.image img {
+  width: 100%;
+  height: 100%;
+  height: auto;
+  transition: transform 3s ease;
+}
+
+div.image img:hover {
+  transform: scale(1.1);
+}
+
+/*I choose this style for the image because I felt it made sense given the image of earth I used When hovering over the image, the zoom effect
+creates an illusion of you being in space, and getting closer to earth.*/
+
+.credit {
+  width: 35px;
+  height: 30px;
+  border: 2px solid black;
+  padding: 15px;
+  margin: 20px;
+  margin-right: 300px;
+  border-radius: 8px;
+}
